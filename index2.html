@@ -609,40 +609,45 @@ flex-shrink: 0;
             
             <span class="hero-tag mb-2">Un Viaje Inolvidable</span>
             <h1 class="editorial-title fw-bold mb-3" style="font-size: 2.4rem;">Nuestra Historia de Amor</h1>
-            <p class="text-muted mb-4" style="font-size: 1.05rem; line-height: 1.6;">Te invitamos a revivir los momentos más especiales que han construido este hermoso camino juntos.</p>
+            <p class="text-muted mb-4" style="font-size: 1.05rem; line-height: 1.6;">Te invito a revivir los momentos más especiales que han construido este hermoso camino juntos.</p>
             
             <button id="startIntroBtn" class="btn btn-primary w-100 py-3 shadow-sm" style="font-size: 1rem;">Comenzar Recorrido</button>
         </div>
 
         <!-- Sección del Cuestionario -->
-        <div id="quizSection" class="card-modern hidden">
+        <div id="quizSection" class="card-modern my-4 hidden">
             <h2 class="text-center mb-3 fw-bold editorial-title" style="font-size: 2rem;">Validación de Identidad</h2>
             <p class="text-muted text-center mb-4" style="font-size: 0.95rem;">Por favor, responde correctamente a las siguientes preguntas seleccionando la fecha correspondiente para poder avanzar.</p>
 
             <form id="quizForm">
                 <div class="mb-3">
-                    <label for="q1" class="form-label fw-medium small">1. ¿Cuál es tu fecha de nacimiento?</label>
+                    <label for="q1" class="form-label fw-medium small">1. ¿Cuándo fue nuestra primera conversación por instagram?</label>
                     <input type="date" class="form-control" id="q1" required>
                 </div>
                 
                 <div class="mb-3">
-                    <label for="q2" class="form-label fw-medium small">2. ¿Cuál es la fecha de tu graduación?</label>
+                    <label for="q2" class="form-label fw-medium small">2. ¿Cuándo fue nuestra primera foto juntos?</label>
                     <input type="date" class="form-control" id="q2" required>
                 </div>
 
                 <div class="mb-3">
-                    <label for="q3" class="form-label fw-medium small">3. ¿Cuál es la fecha de tu primer empleo?</label>
+                    <label for="q3" class="form-label fw-medium small">3. ¿Cuándo fue nuestro primer baile?</label>
                     <input type="date" class="form-control" id="q3" required>
                 </div>
 
                 <div class="mb-3">
-                    <label for="q4" class="form-label fw-medium small">4. ¿Cuál es la fecha de compra de tu primer coche?</label>
+                    <label for="q4" class="form-label fw-medium small">4. ¿Cuándo fue nuestra primera llamada?</label>
                     <input type="date" class="form-control" id="q4" required>
                 </div>
 
                 <div class="mb-4">
-                    <label for="q5" class="form-label fw-medium small">5. ¿Cuál es la fecha de tu boda?</label>
+                    <label for="q5" class="form-label fw-medium small">5. ¿Cuándo fue nuestro primer beso?</label>
                     <input type="date" class="form-control" id="q5" required>
+                </div>
+
+                <div class="mb-4">
+                    <label for="q6" class="form-label fw-medium small">6. ¿Cuándo fue nuestra primera cita?</label>
+                    <input type="date" class="form-control" id="q6" required>
                 </div>
 
                 <button type="submit" class="btn btn-primary w-100 mt-2 shadow-sm">Validar Respuestas</button>
@@ -693,7 +698,7 @@ flex-shrink: 0;
 
             <div class="timeline-wrapper">
 
-                <!-- Hito 1: Nacimiento -->
+                <!-- Hito 1: Conversación -->
                 <div class="timeline-block">
                     <div class="timeline-node">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
@@ -701,16 +706,16 @@ flex-shrink: 0;
                         </svg>
                     </div>
                     <div class="timeline-content">
-                        <span class="timeline-date-badge">25 de Marzo, 2000</span>
-                        <h2 class="timeline-title">El Comienzo de la Vida</h2>
-                        <p class="timeline-desc">El día en que dio inicio esta maravillosa travesía. Una fecha mágica que marcó el nacimiento de alguien extraordinario, llenando de luz, alegría y esperanza el mundo entero.</p>
+                        <span class="timeline-date-badge">21 de Octubre, 2025</span>
+                        <h2 class="timeline-title">El Primer Eco en la Distancia</h2>
+                        <p class="timeline-desc">Aquel instante en que una notificación cambió el rumbo de nuestros días. Un simple mensaje bastó para encender la chispa de una complicidad infinita, descubriendo que al otro lado de la pantalla latía alguien destinado a transformar nuestra vida para siempre.</p>
                     </div>
                     <div class="timeline-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="Nacimiento / Infancia" class="timeline-img">
+                        <img src="fotos/conversacion.jpeg" alt="Foto Conversacion" class="timeline-img">
                     </div>
                 </div>
 
-                <!-- Hito 2: Graduación -->
+                <!-- Hito 2: Foto -->
                 <div class="timeline-block">
                     <div class="timeline-node">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
@@ -718,16 +723,17 @@ flex-shrink: 0;
                         </svg>
                     </div>
                     <div class="timeline-content">
-                        <span class="timeline-date-badge">16 de Noviembre, 2018</span>
-                        <h2 class="timeline-title">La Graduación</h2>
-                        <p class="timeline-desc">La feliz culminación de años de esfuerzo, desvelos y dedicación. Este logro reafirmó la capacidad de alcanzar cualquier meta y abrió la puerta hacia un horizonte profesional brillante.</p>
+                        <span class="timeline-date-badge">28 de Noviembre, 2025</span>
+                        <h2 class="timeline-title">El Refugio de Nuestra Mirada</h2>
+                        <p class="timeline-desc">El primer destello de lo que sabíamos que era eterno. Al juntar nuestras sonrisas frente al lente, el tiempo pareció detenerse, inmortalizando en una imagen la timidez, la ilusión y la certeza de que ya no éramos dos mundos separados.</p>
                     </div>
                     <div class="timeline-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="Graduación" class="timeline-img">
+                        <!-- <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=800&q=80" alt="Graduación" class="timeline-img"> -->
+                        <img src="fotos/foto.jpg" alt="Primera Foto" class="timeline-img">
                     </div>
                 </div>
 
-                <!-- Hito 3: Primer Empleo -->
+                <!-- Hito 3: Primer Baile -->
                 <div class="timeline-block">
                     <div class="timeline-node">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
@@ -735,16 +741,16 @@ flex-shrink: 0;
                         </svg>
                     </div>
                     <div class="timeline-content">
-                        <span class="timeline-date-badge">22 de Enero, 2020</span>
-                        <h2 class="timeline-title">El Primer Empleo</h2>
-                        <p class="timeline-desc">El primer gran paso en el mundo profesional. Los nervios del inicio, los aprendizajes diarios y la enorme satisfacción de cosechar los frutos del propio trabajo con independencia.</p>
+                        <span class="timeline-date-badge">06 de Diciembre, 2025</span>
+                        <h2 class="timeline-title">El Compás de Dos Almas</h2>
+                        <p class="timeline-desc">Entre notas suaves y pasos improvisados, el mundo entero se desvaneció. Al compás de la música, nuestros corazones encontraron el mismo ritmo, convirtiendo un instante efímero en un vals eterno de promesas susurradas al oído.</p>
                     </div>
                     <div class="timeline-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80" alt="Primer Empleo" class="timeline-img">
+                        <img src="fotos/baile.jpg" alt="Primer Baile" class="timeline-img">
                     </div>
                 </div>
 
-                <!-- Hito 4: Primer Coche -->
+                <!-- Hito 4: Primera Llamada -->
                 <div class="timeline-block">
                     <div class="timeline-node">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
@@ -752,16 +758,16 @@ flex-shrink: 0;
                         </svg>
                     </div>
                     <div class="timeline-content">
-                        <span class="timeline-date-badge">20 de Julio, 2022</span>
-                        <h2 class="timeline-title">El Primer Coche</h2>
-                        <p class="timeline-desc">La maravillosa conquista de la libertad y nuevos caminos por recorrer. Tomar las llaves del primer auto simbolizó incontables viajes espontáneos y momentos inolvidables en la carretera.</p>
+                        <span class="timeline-date-badge">13 de Diciembre, 2025</span>
+                        <h2 class="timeline-title">La Melodía de tu Voz</h2>
+                        <p class="timeline-desc">Horas enteras que se esfumaron en susurros y risas cómplices. Escuchar tu voz por primera vez fue descubrir un hogar en la distancia, un refugio cálido donde el eco de tus palabras se grabó en lo más profundo de nuestra memoria.</p>
                     </div>
                     <div class="timeline-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Primer Coche" class="timeline-img">
+                        <img src="fotos/llamada.jpeg" alt="Primera Llamada" class="timeline-img" style="object-fit: initial;">
                     </div>
                 </div>
 
-                <!-- Hito 5: La Boda -->
+                <!-- Hito 5: Primer Beso -->
                 <div class="timeline-block">
                     <div class="timeline-node">
                         <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
@@ -769,12 +775,29 @@ flex-shrink: 0;
                         </svg>
                     </div>
                     <div class="timeline-content">
-                        <span class="timeline-date-badge">11 de Mayo, 2024</span>
-                        <h2 class="timeline-title">Nuestra Boda</h2>
-                        <p class="timeline-desc">El día más romántico y sublime de todos. Rodeados de quienes más amamos, unimos nuestras vidas para siempre, prometiendo caminar juntos en complicidad, respeto y amor infinito.</p>
+                        <span class="timeline-date-badge">17 de Diciembre, 2025</span>
+                        <h2 class="timeline-title">El Instante en que el Tiempo se Detuvo</h2>
+                        <p class="timeline-desc">El punto exacto donde las palabras sobraron y el universo entero cobró sentido. Un roce de labios suave y sincero que derrumbó cualquier duda, sellando con la magia del amor verdadero el pacto de caminar siempre juntos.</p>
                     </div>
                     <div class="timeline-image-wrapper">
-                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Nuestra Boda" class="timeline-img">
+                        <img src="fotos/beso.jpeg" alt="Primer Beso" class="timeline-img">
+                    </div>
+                </div>
+
+                <!-- Hito 6: Cita -->
+                <div class="timeline-block">
+                    <div class="timeline-node">
+                        <svg viewBox="0 0 24 24" fill="currentColor" class="heart-icon">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <div class="timeline-content">
+                        <span class="timeline-date-badge">24 de Enero, 2026</span>
+                        <h2 class="timeline-title">El Comienzo de Nuestro Destino</h2>
+                        <p class="timeline-desc">Los nervios a flor de piel y la ilusión latiendo en el pecho. Sentarnos frente a frente hizo evidente lo que ya intuíamos: cada mirada compartida esa noche era el cimiento perfecto de la historia de amor más hermosa que jamás habríamos imaginado.</p>
+                    </div>
+                    <div class="timeline-image-wrapper">
+                        <img src="fotos/cita.jpeg" alt="Nuestra Cita" class="timeline-img">
                     </div>
                 </div>
 
@@ -876,11 +899,12 @@ flex-shrink: 0;
             e.preventDefault();
 
             const correctAnswers = {
-                q1: '2000-03-25',
-                q2: '2018-11-16',
-                q3: '2020-01-22',
-                q4: '2022-07-20',
-                q5: '2026-06-20'
+                q1: '2025-10-21',
+                q2: '2025-11-28',
+                q3: '2025-12-06',
+                q4: '2025-12-13',
+                q5: '2025-12-17',
+                q6: '2026-01-24'
             };
 
             const userAnswers = {
@@ -888,7 +912,8 @@ flex-shrink: 0;
                 q2: document.getElementById('q2').value,
                 q3: document.getElementById('q3').value,
                 q4: document.getElementById('q4').value,
-                q5: document.getElementById('q5').value
+                q5: document.getElementById('q5').value,
+                q6: document.getElementById('q6').value
             };
 
             const initialContainer = document.getElementById('initialContainer');
@@ -898,11 +923,12 @@ flex-shrink: 0;
             const errorModal = document.getElementById('errorModal');
             const errorMessageText = document.getElementById('errorMessageText');
 
-            if (userAnswers.q1 !== correctAnswers.q1 &&
-                userAnswers.q2 !== correctAnswers.q2 &&
-                userAnswers.q3 !== correctAnswers.q3 &&
-                userAnswers.q4 !== correctAnswers.q4 &&
-                userAnswers.q5 === correctAnswers.q5) {
+            if (userAnswers.q1 === correctAnswers.q1 &&
+                userAnswers.q2 === correctAnswers.q2 &&
+                userAnswers.q3 === correctAnswers.q3 &&
+                userAnswers.q4 === correctAnswers.q4 &&
+                userAnswers.q5 === correctAnswers.q5 &&
+                userAnswers.q6 === correctAnswers.q6) {
                 
                 quizSection.classList.add('hidden');
                 loaderSection.classList.remove('hidden');
