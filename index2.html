@@ -967,6 +967,29 @@ flex-shrink: 0;
                 closeModal();
             }
         });
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const audio = new Audio("Fotos/MiReina.mp3");
+
+            const iniciarAudio = () => {
+                audio.play().then(() => {
+                    // Una vez que suena, quitamos los eventos para que no se reinicie en cada clic
+                    document.removeEventListener("click", iniciarAudio);
+                    document.removeEventListener("keydown", iniciarAudio);
+                    document.removeEventListener("touchstart", iniciarAudio);
+                }).catch((err) => {
+                    console.error("Aún bloqueado:", err);
+                });
+            };
+
+            // Intenta reproducir al cargar (funcionará solo si el usuario ya interactuó antes con tu dominio)
+            iniciarAudio();
+
+            // Si falló al cargar, se activará automáticamente en su primera interacción con la página
+            document.addEventListener("click", iniciarAudio);
+            document.addEventListener("keydown", iniciarAudio);
+            document.addEventListener("touchstart", iniciarAudio);
+        });
     </script>
 </body>
 </html>
